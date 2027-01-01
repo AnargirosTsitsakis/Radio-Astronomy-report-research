@@ -92,7 +92,7 @@ python make_figures.py
 
 Anargyros Tsitsakis, School of Electrical and Computer Engineering, Aristotle University of Thessaloniki.
 
-Claude (Anthropic) was used to write simulation-automation and analysis code, run simulations, process data, draw the charts and draft this page.
+Claude (Anthropic) was used to write simulation-automation and analysis code, when the simulation process was long and needed of small changes in the model, run simulations designed and instructed by the author ,save the files for future simulation plots and draft this page.
 
 ## Reference
 
